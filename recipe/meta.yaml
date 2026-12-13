@@ -3,7 +3,7 @@
 
 package:
   name: r-rly
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a2d106da0d6f7e782c1c7b53de489aa5d1ac6df2580d5fb41157c89f6e727235
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
